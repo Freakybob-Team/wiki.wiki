@@ -1,0 +1,1 @@
+Welcome to the Freakybob Wiki! We are getting things set-up, so please be patient.
